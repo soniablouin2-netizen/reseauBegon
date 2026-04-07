@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf version="1.2" xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http:///www.gexf.net/1.1draft/viz">
+  <meta/>
+  <graph defaultedgetype="directed">
+    <attributes class="node">
+      <attribute id="Nom" title="Nom" type="string"/>
+      <attribute id="Genre" title="Genre" type="string"/>
+      <attribute id="Occupation" title="Occupation" type="string"/>
+      <attribute id="betweennessCentrality" title="betweennessCentrality" type="double"/>
+      <attribute id="rawSize" title="rawSize" type="double"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="Type" title="Type" type="string"/>
+      <attribute id="Label" title="Label" type="string"/>
+      <attribute id="rawWeight" title="rawWeight" type="integer"/>
+    </attributes>
+    <nodes>
+      <node id="1" label="Rocbert, Élisabeth">
+        <attvalues>
+          <attvalue for="Nom" value="Rocbert, Élisabeth"/>
+          <attvalue for="Genre" value="Féminin"/>
+          <attvalue for="Occupation" value="aucune"/>
+          <attvalue for="betweennessCentrality" value="0.2777777777777778"/>
+          <attvalue for="rawSize" value="40"/>
+        </attvalues>
+        <viz:color r="158" g="84" b="60"/>
+        <viz:size value="40"/>
+        <viz:position x="531.5627591233964" y="692.8963997629024"/>
+      </node>
+      <node id="2" label="Rocbert, Étienne">
+        <attvalues>
+          <attvalue for="Nom" value="Rocbert, Étienne"/>
+          <attvalue for="Genre" value="Masculin"/>
+          <attvalue for="Occupation" value="administration"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="84" g="96" b="82"/>
+        <viz:size value="10"/>
+        <viz:position x="469.645355765688" y="433.8881944074435"/>
+      </node>
+      <node id="3" label="Bégon, Claude-Michel">
+        <attvalues>
+          <attvalue for="Nom" value="Bégon, Claude-Michel"/>
+          <attvalue for="Genre" value="Masculin"/>
+          <attvalue for="Occupation" value="administration"/>
+          <attvalue for="betweennessCentrality" value="0.06944444444444445"/>
+          <attvalue for="rawSize" value="18.57142857142857"/>
+        </attvalues>
+        <viz:color r="84" g="96" b="82"/>
+        <viz:size value="18.57142857142857"/>
+        <viz:position x="163.4426734652505" y="491.647428478429"/>
+      </node>
+      <node id="4" label="Bégon, Catherine">
+        <attvalues>
+          <attvalue for="Nom" value="Bégon, Catherine"/>
+          <attvalue for="Genre" value="Féminin"/>
+          <attvalue for="Occupation" value="aucune"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="14.285714285714285"/>
+        </attvalues>
+        <viz:color r="158" g="84" b="60"/>
+        <viz:size value="14.285714285714285"/>
+        <viz:position x="-138.16060044028677" y="739.6974650204145"/>
+      </node>
+      <node id="5" label="Barrin de la Galissonnière, Roland-Michel">
+        <attvalues>
+          <attvalue for="Nom" value="Barrin de la Galissonnière, Roland-Michel"/>
+          <attvalue for="Genre" value="Masculin"/>
+          <attvalue for="Occupation" value="administration"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="22.857142857142858"/>
+        </attvalues>
+        <viz:color r="84" g="96" b="82"/>
+        <viz:size value="22.857142857142858"/>
+        <viz:position x="217.19720573383916" y="1091.4177937627644"/>
+      </node>
+      <node id="6" label="Michel de Villebois de la Rouvillière, Honoré">
+        <attvalues>
+          <attvalue for="Nom" value="Michel de Villebois de la Rouvillière, Honoré"/>
+          <attvalue for="Genre" value="Masculin"/>
+          <attvalue for="Occupation" value="administration"/>
+          <attvalue for="betweennessCentrality" value="0.09027777777777778"/>
+          <attvalue for="rawSize" value="22.857142857142858"/>
+        </attvalues>
+        <viz:color r="84" g="96" b="82"/>
+        <viz:size value="22.857142857142858"/>
+        <viz:position x="1143.5276608912231" y="657.6846503653761"/>
+      </node>
+      <node id="7" label="Bégon, Marie-Catherine-Élisabeth">
+        <attvalues>
+          <attvalue for="Nom" value="Bégon, Marie-Catherine-Élisabeth"/>
+          <attvalue for="Genre" value="Féminin"/>
+          <attvalue for="Occupation" value="aucune"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="22.857142857142858"/>
+        </attvalues>
+        <viz:color r="158" g="84" b="60"/>
+        <viz:size value="22.857142857142858"/>
+        <viz:position x="608.4542310016202" y="1223.4531653083623"/>
+      </node>
+      <node id="8" label="Michel, Marie-Catherine">
+        <attvalues>
+          <attvalue for="Nom" value="Michel, Marie-Catherine"/>
+          <attvalue for="Genre" value="Féminin"/>
+          <attvalue for="Occupation" value="aucune"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="18.57142857142857"/>
+        </attvalues>
+        <viz:color r="158" g="84" b="60"/>
+        <viz:size value="18.57142857142857"/>
+        <viz:position x="1017.354303211858" y="1007.5727364522172"/>
+      </node>
+      <node id="9" label="Le Moyne de Longueuil, Charles">
+        <attvalues>
+          <attvalue for="Nom" value="Le Moyne de Longueuil, Charles"/>
+          <attvalue for="Genre" value="Masculin"/>
+          <attvalue for="Occupation" value="administration"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="14.285714285714285"/>
+        </attvalues>
+        <viz:color r="84" g="96" b="82"/>
+        <viz:size value="14.285714285714285"/>
+        <viz:position x="244.53125357530996" y="298.6620960372137"/>
+      </node>
+      <node id="10" label="Guiton Monrepos, Jacques-Joseph">
+        <attvalues>
+          <attvalue for="Nom" value="Guiton Monrepos, Jacques-Joseph"/>
+          <attvalue for="Genre" value="Masculin"/>
+          <attvalue for="Occupation" value="administration"/>
+          <attvalue for="betweennessCentrality" value="0.1736111111111111"/>
+          <attvalue for="rawSize" value="18.57142857142857"/>
+        </attvalues>
+        <viz:color r="84" g="96" b="82"/>
+        <viz:size value="18.57142857142857"/>
+        <viz:position x="912.1462758445462" y="355.0913353263272"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="735bbec8-451c-4152-95e9-054ae855db7e" source="1" target="2" weight="6" label="fille de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="fille de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="106a2a37-25e5-4b03-901e-3974529f87c1" source="1" target="3" weight="6" label="épouse de">
+        <attvalues>
+          <attvalue for="Type" value="mariage"/>
+          <attvalue for="Label" value="épouse de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="218" g="218" b="210"/>
+      </edge>
+      <edge id="2788679b-3d7d-475a-b260-dfbfbe8f6c01" source="3" target="4" weight="6" label="frère de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="frère de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="385637a1-9337-4d32-999e-bef9d507e838" source="4" target="5" weight="6" label="mère de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="mère de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="5d0d39c8-c05d-4a6b-8c05-2603bd8965a1" source="3" target="5" weight="6" label="oncle de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="oncle de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="a2101cb5-9303-4d9b-bdef-a9179a67d15d" source="7" target="5" weight="6" label="cousine de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="cousine de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="c9b1ef9c-ee31-4625-b7b2-14fb2fe91ddc" source="7" target="6" weight="6" label="épouse de">
+        <attvalues>
+          <attvalue for="Type" value="mariage"/>
+          <attvalue for="Label" value="épouse de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="218" g="218" b="210"/>
+      </edge>
+      <edge id="f707fbe0-7cd4-476d-a252-69df40d383a8" source="1" target="6" weight="6" label="belle-mère de">
+        <attvalues>
+          <attvalue for="Type" value="mariage"/>
+          <attvalue for="Label" value="belle-mère de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="218" g="218" b="210"/>
+      </edge>
+      <edge id="73be0f90-bb50-410d-a203-4c024687382e" source="1" target="7" weight="6" label="mère de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="mère de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="72a0a034-e8f5-4c6a-bde1-b15cadfd6205" source="7" target="8" weight="6" label="mère de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="mère de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="dc627892-8116-4757-9d06-68bfb00ac92f" source="1" target="8" weight="6" label="grand-mère de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="grand-mère de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="096c3468-dde0-4e1d-bd2e-84618a6ec9ad" source="6" target="8" weight="6" label="père de">
+        <attvalues>
+          <attvalue for="Type" value="familial"/>
+          <attvalue for="Label" value="père de"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="128" g="128" b="128"/>
+      </edge>
+      <edge id="754577d9-cc0d-42c1-9282-836fb9a873aa" source="1" target="5" weight="6" label="tante par alliance">
+        <attvalues>
+          <attvalue for="Type" value="mariage"/>
+          <attvalue for="Label" value="tante par alliance"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="218" g="218" b="210"/>
+      </edge>
+      <edge id="47b2c7a9-cbb0-4dbb-b17e-8fd022891703" type="undirected" source="1" target="9" weight="6" label="négatif">
+        <attvalues>
+          <attvalue for="Type" value="relationnel"/>
+          <attvalue for="Label" value="négatif"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="189" g="190" b="167"/>
+      </edge>
+      <edge id="c4d78227-8260-4962-ad4d-af524e34633a" type="undirected" source="9" target="10" weight="6" label="amical">
+        <attvalues>
+          <attvalue for="Type" value="relationnel"/>
+          <attvalue for="Label" value="amical"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="189" g="190" b="167"/>
+      </edge>
+      <edge id="bac8a983-af6c-40f0-81a0-705ced2b0f4b" type="undirected" source="1" target="10" weight="6" label="négatif">
+        <attvalues>
+          <attvalue for="Type" value="relationnel"/>
+          <attvalue for="Label" value="négatif"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="189" g="190" b="167"/>
+      </edge>
+      <edge id="e04dca89-18ad-4d58-9561-fe32dfb354df" type="undirected" source="6" target="10" weight="6" label="opposition">
+        <attvalues>
+          <attvalue for="Type" value="professionnel"/>
+          <attvalue for="Label" value="opposition"/>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="195" g="174" b="156"/>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
